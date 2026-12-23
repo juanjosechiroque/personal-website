@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Una sola integración, sin cobros duplicados y con el código abierto en GitHub.">
+    <link rel="canonical" href="https://juanjosechiroque.com/es/proyectos/api-pagos.html">
+    <link rel="alternate" hreflang="en" href="https://juanjosechiroque.com/projects/payments-api.html">
+    <link rel="alternate" hreflang="es" href="https://juanjosechiroque.com/es/proyectos/api-pagos.html">
+    <title>Pagos con Stripe y PayPal | Juan José Chiroque</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pagos con Stripe y PayPal | Juan José Chiroque">
+    <meta property="og:description" content="Una sola integración, sin cobros duplicados y con el código abierto en GitHub.">
+    <meta property="og:url" content="https://juanjosechiroque.com/es/proyectos/api-pagos.html">
+    <meta property="og:image" content="https://juanjosechiroque.com/assets/images/social-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <script src="../../assets/js/config.js" defer></script>
+    <script src="../../assets/js/site.js" defer></script>
+  </head>
+  <body class="recruiter-v2">
+    <a class="skip-link" href="#main-content">Ir al contenido</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="wordmark" href="../index.html" aria-label="Juan José Chiroque: inicio">Juan José Chiroque</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Abrir navegación</span><span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+          <a href="../index.html#projects">Proyectos</a><a href="../index.html#experience">Experiencia</a><a href="../index.html#expertise">Conocimientos</a><a href="../index.html#about">Sobre mí</a><a href="../index.html#contact">Contacto</a><a class="lang-switch" href="../../projects/payments-api.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <article class="section case"><div class="container">
+          <a class="back-link" href="../index.html#projects">Volver a proyectos</a>
+          <h1>Stripe y PayPal en una sola integración</h1>
+          <p class="case-lead">Proyecto propio de código abierto. Puedes revisar cada línea.</p>
+          <a class="button button-secondary" href="https://github.com/juanjosechiroque/nodejs-typescript-multi-payment-gateway" target="_blank" rel="noopener noreferrer">Ver el código en GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (abre en otra pestaña)</span></a>
+          <dl class="case-meta"><div><dt>Mi rol</dt><dd>Autor</dd></div><div><dt>Tipo</dt><dd>Código abierto</dd></div><div><dt>Documentación</dt><dd>OpenAPI</dd></div><div><dt>Tecnología</dt><dd>Node.js, TypeScript</dd></div></dl>
+          <div class="shot"><img src="../../assets/images/projects/payments-api.webp" width="1800" height="1013" alt="Diagrama: la tienda usa una sola API que conecta con Stripe y PayPal"></div>
+          <div class="case-figures"><div><strong>70%+</strong><span>del código cubierto por pruebas</span></div><div><strong>2</strong><span>proveedores tras la misma interfaz</span></div></div>
+          <section class="case-row"><h2>El punto de partida</h2><div><p>Sumar un proveedor de pago suele obligar a cambiar el resto del sistema. Quería evitarlo.</p></div></section>
+          <section class="case-row"><h2>Lo que construí</h2><div><ul><li>Una misma interfaz para cobrar y reembolsar con cualquiera de los dos.</li><li>Verifica que cada aviso de pago venga del proveedor.</li><li>Guarda un registro de cada evento.</li></ul></div></section>
+          <div class="case-gallery"><div class="scene ice" aria-hidden="true"><div class="sheet"><strong>Registro de eventos</strong><p><span>Pago creado</span><span><b class="tag lt">Stripe</b></span></p><p><span>Firma del aviso</span><span><b class="tag ">Verificada</b></span></p><p><span>Aviso repetido</span><span><b class="tag am">Ignorado</b></span></p><p><span>Pago confirmado</span><span><b class="tag ">Listo</b></span></p></div></div><div class="scene sand" aria-hidden="true"><div class="sheet"><strong>Cobro reintentado</strong><p><span>Primer intento</span><span><b class="tag am">Sin respuesta</b></span></p><p><span>Segundo intento</span><span><b class="tag ">Cobrado</b></span></p><p><span>Cobros al cliente</span><span>1</span></p></div></div></div>
+          <section class="case-row"><h2>La decisión clave</h2><div><p>Cuando falla la conexión, lo peligroso es reintentar y cobrar dos veces. Cada cobro lleva una clave única, así que repetirlo no genera un segundo cargo.</p></div></section>
+          <section class="case-row"><h2>El resultado</h2><div><p>Agregar otro proveedor no toca la lógica del negocio.</p></div></section>
+          <p class="case-note">Los registros son ejemplos.</p>
+          <a class="next-project" href="plataforma-envios.html"><span>Siguiente proyecto</span><strong>Migración de una plataforma de envíos</strong></a>
+      </div></article>
+
+      <section id="contact" class="section contact"><div class="container contact-inner"><p class="kicker">Conversemos</p><h2>¿Quieres algo así para tu negocio?</h2><div class="actions"><a class="button button-primary" href="https://calendly.com/juanjosechiroque/intro-call" data-link="calendly" target="_blank" rel="noopener noreferrer">Agenda una llamada <span aria-hidden="true">↗</span><span class="sr-only"> (abre en otra pestaña)</span></a><a class="button button-secondary" href="mailto:hello@juanjosechiroque.com" data-link="email">Escríbeme</a><a class="button button-secondary" href="https://wa.me/51996285630" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span><span class="sr-only"> (abre en otra pestaña)</span></a></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><div><a class="wordmark" href="../index.html">Juan José Chiroque</a><p>Senior Backend Engineer · Tech Lead</p></div><div class="footer-links"><a href="https://www.linkedin.com/in/juanjosechiroque/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/juanjosechiroque" data-link="github" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:hello@juanjosechiroque.com" data-link="email">Correo</a></div><p class="copyright">© <span data-year>2026</span> Juan José Chiroque</p></div></footer>
+  </body>
+</html>

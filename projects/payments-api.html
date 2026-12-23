@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="One integration, no duplicate charges, and open-source code on GitHub.">
+    <link rel="canonical" href="https://juanjosechiroque.com/projects/payments-api.html">
+    <link rel="alternate" hreflang="en" href="https://juanjosechiroque.com/projects/payments-api.html">
+    <link rel="alternate" hreflang="es" href="https://juanjosechiroque.com/es/proyectos/api-pagos.html">
+    <title>Payments with Stripe and PayPal | Juan José Chiroque</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Payments with Stripe and PayPal | Juan José Chiroque">
+    <meta property="og:description" content="One integration, no duplicate charges, and open-source code on GitHub.">
+    <meta property="og:url" content="https://juanjosechiroque.com/projects/payments-api.html">
+    <meta property="og:image" content="https://juanjosechiroque.com/assets/images/social-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <script src="../assets/js/config.js" defer></script>
+    <script src="../assets/js/site.js" defer></script>
+  </head>
+  <body class="recruiter-v2">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="wordmark" href="../index.html" aria-label="Juan José Chiroque: home">Juan José Chiroque</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open navigation</span><span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#expertise">Expertise</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="lang-switch" href="../es/proyectos/api-pagos.html" lang="es" hreflang="es">Español</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <article class="section case"><div class="container">
+          <a class="back-link" href="../index.html#projects">Back to projects</a>
+          <h1>Stripe and PayPal in a single integration</h1>
+          <p class="case-lead">My own open-source project. You can review every line.</p>
+          <a class="button button-secondary" href="https://github.com/juanjosechiroque/nodejs-typescript-multi-payment-gateway" target="_blank" rel="noopener noreferrer">View the code on GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          <dl class="case-meta"><div><dt>Role</dt><dd>Author</dd></div><div><dt>Type</dt><dd>Open source</dd></div><div><dt>Documentation</dt><dd>OpenAPI</dd></div><div><dt>Technology</dt><dd>Node.js, TypeScript</dd></div></dl>
+          <div class="shot"><img src="../assets/images/projects/payments-api.webp" width="1800" height="1013" alt="Diagram: the store uses one API that connects to Stripe and PayPal"></div>
+          <div class="case-figures"><div><strong>70%+</strong><span>of the code covered by tests</span></div><div><strong>2</strong><span>providers behind the same interface</span></div></div>
+          <section class="case-row"><h2>The starting point</h2><div><p>Adding a payment provider often means changing the rest of the system. I wanted to avoid that.</p></div></section>
+          <section class="case-row"><h2>What I built</h2><div><ul><li>One interface to charge and refund with either provider.</li><li>Checks that every payment notice really comes from the provider.</li><li>Keeps a record of every event.</li></ul></div></section>
+          <div class="case-gallery"><div class="scene ice" aria-hidden="true"><div class="sheet"><strong>Event log</strong><p><span>Payment created</span><span><b class="tag lt">Stripe</b></span></p><p><span>Notice signature</span><span><b class="tag ">Verified</b></span></p><p><span>Repeated notice</span><span><b class="tag am">Ignored</b></span></p><p><span>Payment confirmed</span><span><b class="tag ">Done</b></span></p></div></div><div class="scene sand" aria-hidden="true"><div class="sheet"><strong>Retried charge</strong><p><span>First attempt</span><span><b class="tag am">No response</b></span></p><p><span>Second attempt</span><span><b class="tag ">Charged</b></span></p><p><span>Charges to the customer</span><span>1</span></p></div></div></div>
+          <section class="case-row"><h2>The key decision</h2><div><p>When a connection drops, the risk is retrying and charging twice. Each charge carries a unique key, so repeating it never creates a second one.</p></div></section>
+          <section class="case-row"><h2>The result</h2><div><p>Adding another provider doesn’t touch the business logic.</p></div></section>
+          <p class="case-note">Records are examples.</p>
+          <a class="next-project" href="shipping-platform.html"><span>Next project</span><strong>Shipping platform migration</strong></a>
+      </div></article>
+
+      <section id="contact" class="section contact"><div class="container contact-inner"><p class="kicker">Let’s talk</p><h2>Have a similar project?</h2><div class="actions"><a class="button button-primary" href="https://calendly.com/juanjosechiroque/intro-call" data-link="calendly" target="_blank" rel="noopener noreferrer">Schedule a conversation <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a class="button button-secondary" href="mailto:hello@juanjosechiroque.com" data-link="email">Email me</a></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><div><a class="wordmark" href="../index.html">Juan José Chiroque</a><p>Senior Backend Engineer · Tech Lead</p></div><div class="footer-links"><a href="https://www.linkedin.com/in/juanjosechiroque/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/juanjosechiroque" data-link="github" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:hello@juanjosechiroque.com" data-link="email">Email</a></div><p class="copyright">© <span data-year>2026</span> Juan José Chiroque</p></div></footer>
+  </body>
+</html>
